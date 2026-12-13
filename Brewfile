@@ -38,6 +38,7 @@ mas 'Whatsapp', id: 310633997
 mas 'WiFi Scanner', id: 411680127
 mas 'Xcode', id: 497799835
 
+
 cask '1password'
 cask 'cleanshot'
 cask 'coconutbattery'
@@ -52,10 +53,10 @@ cask 'fork'
 cask 'graphiql'
 cask 'imageoptim'
 cask 'insomnia'
-cask 'iterm2'
 cask 'monitorcontrol'
 cask 'notion'
 cask 'proxyman'
+cask 'rex-app'
 cask 'sketch'
 cask 'sloth'
 cask 'tableplus'
